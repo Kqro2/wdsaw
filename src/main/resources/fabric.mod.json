@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "quickhud",
+  "version": "1.12.0",
+  "name": "Kqro's HUD",
+  "description": "HUD info, combat helpers, kill effects and visual tweaks. Press Right Alt to open the menu.",
+  "environment": "client",
+  "mixins": [
+    "quickhud.mixins.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "com.example.quickhud.QuickHud"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  },
+  "authors": [
+    "Kqro"
+  ],
+  "icon": "assets/quickhud/icon.png"
+}

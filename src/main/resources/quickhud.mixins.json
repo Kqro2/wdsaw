@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.example.quickhud.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererAccessor",
+    "OverlayTextureAccessor",
+    "EntityRendererMixin",
+    "PlayerListHudMixin",
+    "ItemEntityRendererMixin",
+    "PingMixin",
+    "WebItemTintMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
